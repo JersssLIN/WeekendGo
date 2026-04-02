@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  --bg-shell: #f7f1e6;
+  --font-display:
+    "Microsoft YaHei UI",
+    "PingFang SC",
+    "Hiragino Sans GB",
+    "Noto Sans CJK SC",
+    "Source Han Sans SC",
+    "Gill Sans",
+    sans-serif;
+  --font-mono:
+    "Cascadia Mono",
+    "IBM Plex Mono",
+    "Consolas",
+    "Lucida Console",
+    monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-display), sans-serif;
+  color: #10212c;
+  text-rendering: optimizeLegibility;
+}
+
+code,
+pre,
+.font-mono {
+  font-family: var(--font-mono), monospace;
+}
+
+::selection {
+  background: rgba(15, 61, 51, 0.18);
+  color: #07111e;
+}
